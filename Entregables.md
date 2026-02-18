@@ -18,4 +18,4 @@ Entregables y tareas de la clase para el proyecto.
 </p>
 
 ## Pantallas Principales para la App
-[Mockup app.pdf](https://github.com/user-attachments/files/25379295/Mockup.app.pdf)
+PDF de el Mockup: [Mockup app.pdf](https://github.com/user-attachments/files/25379295/Mockup.app.pdf)
