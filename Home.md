@@ -13,11 +13,10 @@ Aplicación móvil con el objetivo de que los usuarios tengan la oportunidad de 
 
 ## Integrantes del equipo
 
-### Mateo Guerra
-insertar foto acá  
-<img src="" width="200px">  
-correo de la u   
-Biografía:
+### Mateo Guerra 
+<img src="https://github.com/user-attachments/assets/5cb00911-9bc4-476a-bc22-8d72a6e79e04" width="200px">  <br>  
+mdavid.guerram@javeriana.edu.co<br>  
+Estudiante de Ingeniería de Sistemas, sexto semestre, 20 años. Contendiente a programador y diseñador de videojuegos con experiencia amateur en desarrollo de aplicaciones en flutter.
 
 ### Juan Esteban Bello
 <img src="https://github.com/user-attachments/assets/15b1ecae-8053-447e-9679-c69906ebe612" width="200px"><br>    
