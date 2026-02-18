@@ -13,29 +13,30 @@ Aplicación móvil con el objetivo de que los usuarios tengan la oportunidad de 
 
 ## Integrantes del equipo
 
-### Mateo Guerra.
-insertar foto acá
-correo de la u 
+### Mateo Guerra
+insertar foto acá  
+<img src="" width="200px">  
+correo de la u   
 Biografía:
 
-### Juan Esteban Bello.
-![WhatsApp Image 2026-02-17 at 7 17 32 PM](https://github.com/user-attachments/assets/15b1ecae-8053-447e-9679-c69906ebe612)
-belloj-u@javeriana.edu.co
+### Juan Esteban Bello
+<img src="https://github.com/user-attachments/assets/15b1ecae-8053-447e-9679-c69906ebe612" width="200px"><br>    
+belloj-u@javeriana.edu.co<br>     
 Estudiante de Ingeniería de Sistemas, sexto semestre, 20 años. Interesado en ciberseguridad y redes.
 
-### Juan Nicolas Parra.
-![WhatsApp Image 2026-02-17 at 7 48 38 PM](https://github.com/user-attachments/assets/30630d10-b938-4581-b3f5-4a97f6c7cdd4)
-juanparras@javeriana.edu.co
-Estudiante de Ingeniería de Sistemas, sexto semestre, 20 años. Interesada en desarrollo web, gestión de proyectos y blockchain.
+### Juan Nicolas Parra
+<img src="https://github.com/user-attachments/assets/30630d10-b938-4581-b3f5-4a97f6c7cdd4" width="200px"><br>   
+juanparras@javeriana.edu.co<br>   
+Estudiante de Ingeniería de Sistemas, sexto semestre, 20 años. Interesado en desarrollo web, gestión de proyectos y blockchain.
 
-### Santiago Galindo.
-![WhatsApp Image 2026-02-17 at 7 14 54 PM](https://github.com/user-attachments/assets/9384a57c-b4d6-4fd4-b93c-ea01a512a2f7)
-galindosantiago@javeriana.edu.co
+### Santiago Galindo
+<img src="https://github.com/user-attachments/assets/9384a57c-b4d6-4fd4-b93c-ea01a512a2f7" width="200px"><br>   
+galindosantiago@javeriana.edu.co<br>   
 Estudiante de Ingeniería de Sistemas, sexto semestre, 21 años. Interesado en IA, Estructuras de datos y análisis de algoritmos.
 
-### Camila Montealegre.
-![WhatsApp Image 2026-02-17 at 8 30 22 PM](https://github.com/user-attachments/assets/1f8e101f-0ce5-4db1-bffe-737268ea07d9)
-ca.montealegre@javeriana.edu.co
+### Camila Montealegre
+<img src="https://github.com/user-attachments/assets/1f8e101f-0ce5-4db1-bffe-737268ea07d9" width="200px"><br>   
+ca.montealegre@javeriana.edu.co<br>   
 Estudiante de Ingeniería de Sistemas, sexto semestre, 20 años. Interesada en desarrollo web, ciberseguridad y redes.
 
 
