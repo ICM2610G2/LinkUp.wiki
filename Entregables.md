@@ -33,5 +33,10 @@ Entregables y tareas de la clase para el proyecto.
   <img src="https://github.com/user-attachments/assets/342ef096-254e-458a-9517-f460e3ed9db5" >
 </p>
 
+## Diagrama de Clases Final del Proyecto
+<p align="center">
+  <img width="1042" height="1438" alt="DiagramaActualdeClases" src="https://github.com/user-attachments/assets/ac8e8c8a-c33e-42b5-bc4c-89cde8fc64ea" />
+</p>
+
 ## Pantallas Principales para la App
 PDF de el Mockup: [Mockup app.pdf](https://github.com/user-attachments/files/25379295/Mockup.app.pdf)
