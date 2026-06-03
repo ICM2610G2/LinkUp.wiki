@@ -3,14 +3,30 @@ Entregables y tareas de la clase para el proyecto.
 # Sección de Entregables.
 
 ## Historias de Usuario
-- El usuario debe poder crear y administrar una cuenta para poder ver, editar y guardar sus datos personales.
-- El usuario debe poder acceder o crear grupos de búsqueda con amigos para poder tener un objetivo en común. 
-- El usuario debe poder compartir invitaciones a través de NFC para que sus amigos puedan unirse a sus grupos de forma fácil. 
-- Los usuarios en un grupo deben poder elegir cuándo iniciar un nuevo objetivo para así poder verificar que todos están listos. 
-- Los usuarios deben poder ver el objetivo marcado claramente en un mapa que también muestre su ubicación para poder saber en dónde se encuentra el objetivo. 
-- El usuario debe poder ver una ruta óptima desde su ubicación actual hasta el objetivo. 
-- El usuario debe poder tomar foto del lugar objetivo para poder validar que se llegó al lugar utilizando adicionalmente datos de ubicación acelerómetro y magnetómetro. 
-- El usuario debe poder ver sus puntos acumulados sus metas y sus objetivos para motivarlo a seguir completando objetivos con su grupo de amigos.
+
+### Autenticación y perfil
+- Como usuario nuevo, quiero registrarme con email o Google para acceder a la app con mi perfil único.
+- Como usuario, quiero ver y editar mis datos personales para mantener mi perfil actualizado.
+- Como usuario, quiero iniciar sesión con huella dactilar o reconocimiento facial para acceder más rápido sin escribir mi contraseña.
+
+### Sistema social
+- Como usuario, quiero buscar amigos por su gameId (ej. linkup#1234) para conectarme con personas específicas.
+- Como usuario, quiero enviar y recibir solicitudes de amistad para construir mi red de contactos en la app.
+- Como usuario, quiero compartir mi invitación por NFC o QR para que mis amigos se unan fácilmente.
+- Como usuario, quiero ver la ubicación de mis amigos en el mapa para saber dónde están en la ciudad.
+
+### Carreras
+- Como creador, quiero diseñar una carrera colocando checkpoints en el mapa de Bogotá para retar a otros usuarios.
+- Como creador, quiero definir si la carrera es pública o privada para controlar quién puede unirse.
+- Como usuario, quiero unirme al lobby de una carrera y esperar a que el creador la inicie.
+- Como creador, quiero iniciar la carrera desde el lobby cuando todos estén listos.
+- Como usuario, quiero ver los checkpoints y mi ubicación en el mapa para saber a dónde dirigirme.
+- Como usuario, quiero validar cada checkpoint tomando una foto del lugar para avanzar en la carrera y ganar puntos.
+- Como usuario, quiero ver mi posición en el ranking durante la carrera para saber cómo voy frente a los demás.
+
+### Chat
+- Como usuario, quiero chatear directamente con un amigo para comunicarme de forma privada.
+- Como participante de una carrera, quiero tener un chat grupal con los demás participantes para coordinarme durante la carrera.
 
 ## Diagrama de Clases Inicial del Proyecto
 <p align="center">
